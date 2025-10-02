@@ -48,14 +48,6 @@
 - **Pull-to-Refresh**: Update contact list with a simple gesture
 - **Error Handling**: User-friendly error messages and alerts
 
----
-
-## 📸 Screenshots
-
-> 🎨 _Add your app screenshots here to showcase the beautiful UI_
-
----
-
 ## 🛠️ Tech Stack
 
 ### Core
